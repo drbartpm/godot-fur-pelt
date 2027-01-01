@@ -1,6 +1,6 @@
-# Pelt
+# Godot Fur Pelt
 
-Fur for Godot 4: short fur in layers, and tens of thousands of single hairs that hang on guide hairs simulated on the graphics card. GDScript and shaders only, nothing to compile.
+Fur for Godot 4 (the addon is called **Pelt** in the editor): short fur in layers, and tens of thousands of single hairs that hang on guide hairs simulated on the graphics card. GDScript and shaders only, nothing to compile.
 
 ![Wind, raised hackles and a run](docs/moving.webp)
 

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PeltRecipe" format=3]
+
+[ext_resource type="Script" path="res://addons/pelt/pelt_recipe.gd" id="1_jhdu1"]
+
+[resource]
+script = ExtResource("1_jhdu1")
+length = 0.022
+length_by_bone = Dictionary[String, float]({
+"BackLowerLeg": 0.03,
+"Ear": 0.012,
+"FrontLowerLeg": 0.03,
+"Head": 0.012,
+"Neck": 0.03,
+"Tail": 0.18
+})
+bare_surfaces = Array[int]([2, 3, 5, 6])
+limb_words = PackedStringArray("leg", "arm", "thigh", "shin", "calf", "foot", "hand", "hoof", "paw")
+long_hairs = 30000
+short_hairs = 40000
+guides = 1024

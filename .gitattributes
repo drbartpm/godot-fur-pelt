@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.res binary
+*.glb binary
+*.png binary
+*.jpg binary
+# the download of a release holds the addon only
+/demo export-ignore
+/docs export-ignore
+/tests export-ignore
+/project.godot export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

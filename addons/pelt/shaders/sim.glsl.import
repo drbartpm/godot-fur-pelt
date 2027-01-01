@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://caic0qhiymc3t"
+path="res://.godot/imported/sim.glsl-345c7db88bf2243e8be324b2a0d7e718.res"
+
+[deps]
+
+source_file="res://addons/pelt/shaders/sim.glsl"
+dest_files=["res://.godot/imported/sim.glsl-345c7db88bf2243e8be324b2a0d7e718.res"]
+
+[params]
+

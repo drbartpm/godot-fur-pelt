@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="PeltRecipe" format=3]
+
+[ext_resource type="Script" path="res://addons/pelt/pelt_recipe.gd" id="1_fa7uw"]
+
+[resource]
+script = ExtResource("1_fa7uw")
+length = 0.12
+longer_below = 0.0
+limb_words = PackedStringArray("leg", "arm", "thigh", "shin", "calf", "foot", "hand", "hoof", "paw")
+long_hairs = 30000
+short_hairs = 12000
+guides = 1024
